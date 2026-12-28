@@ -17,3 +17,4 @@
 2026-12-28 20:30 UK | X | meme | Me explaining xG to my mates at the pub | conspiracy board
 2026-12-28 20:35 UK | X | image | 28 Dec goals combo live sweat 4/5, waiting on Porto (odds 2.07, no stake) | 6b32c741f75598bb2d034c7c
 2026-12-28 20:37 UK | X | image | 28 Dec results 14/17 (82%), recap caption | 6b32c780eb0865d0de0197c3
+2026-12-28 21:15 UK | X | image | 28 Dec goals combo CASHED 5/5 (odds 2.07, no stake) | 6b32d1408f9d3bf31b0718d6
