@@ -10,3 +10,5 @@
 2026-12-28 | TikTok | cleanup | all 8 TikToks deleted for a fresh start | -
 2026-12-28 17:20 UK | X | meme | The model: 92% chance there's a goal in this one / The game at 85 minutes: 0-0 | this is fine dog
 2026-12-28 17:30 UK | X | image | 28 Dec gem pick won: Al Mokawloon 1-0 Abu Qair (odds 2.19, no stake) | 6b329c4434d85fa1470999b9
+2026-12-28 19:35 UK | X | reply | @FCPorto: Porto have won all 7 home league games this season, 18 score
+2026-12-28 19:37 UK | X | reply | @AlAhly: Zizo's double makes it 2-0. Al Ahly have lost only once in t
