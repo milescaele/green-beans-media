@@ -12,3 +12,6 @@
 2026-12-28 17:30 UK | X | image | 28 Dec gem pick won: Al Mokawloon 1-0 Abu Qair (odds 2.19, no stake) | 6b329c4434d85fa1470999b9
 2026-12-28 19:35 UK | X | reply | @FCPorto: Porto have won all 7 home league games this season, 18 score
 2026-12-28 19:37 UK | X | reply | @AlAhly: Zizo's double makes it 2-0. Al Ahly have lost only once in t
+2026-12-28 20:25 UK | X | meme | How I feel when all 10 goals calls land | celebration dance lets go
+2026-12-28 20:27 UK | X | meme | How are you still guessing when the model exists | confused math
+2026-12-28 20:30 UK | X | meme | Me explaining xG to my mates at the pub | conspiracy board
