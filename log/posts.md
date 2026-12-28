@@ -8,3 +8,4 @@
 2026-12-28 | X | video | 8-league record 352-12 (7 Nov - 27 Dec) | 6b321f74b350673c390d5e65
 2026-12-28 12:00 UK | X | image | 8-league record table (scheduled) | 6b321f8d1f273b60cb025d16
 2026-12-28 | TikTok | cleanup | all 8 TikToks deleted for a fresh start | -
+2026-12-28 17:20 UK | X | meme | The model: 92% chance there's a goal in this one / The game at 85 minutes: 0-0 | this is fine dog
