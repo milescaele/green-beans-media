@@ -9,3 +9,4 @@
 2026-12-28 12:00 UK | X | image | 8-league record table (scheduled) | 6b321f8d1f273b60cb025d16
 2026-12-28 | TikTok | cleanup | all 8 TikToks deleted for a fresh start | -
 2026-12-28 17:20 UK | X | meme | The model: 92% chance there's a goal in this one / The game at 85 minutes: 0-0 | this is fine dog
+2026-12-28 17:30 UK | X | image | 28 Dec gem pick won: Al Mokawloon 1-0 Abu Qair (odds 2.19, no stake) | 6b329c4434d85fa1470999b9
