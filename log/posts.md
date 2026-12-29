@@ -21,3 +21,4 @@
 2026-12-29 15:00 UK | X | video | Port Vale v Rovers pre-match analysis (3D, unbranded, scheduled) | 6b32d70ac2e327497b0ab244
 2026-12-29 07:20 UK | X | meme | Football on the 26th, 27th, 28th and again tonight. / My sleep schedule: #PremierLeague #FootballTwitter | EXPERIMENT: "My sleep schedule:" format, GIF search "exhausted" (0% battery) | UNCONFIRMED: Post clicked, then the browser went offline before the profile could be checked (count was 30 before)
 2026-12-29 07:00 UK | X | image | 29 Dec goals combo the user is on (5 legs O1.5, odds 2.07; GemBet slip redrawn, no bookmaker/QR/code) | 6b3359571bac82a1cf068684
+2026-12-29 07:03 UK | X | image | 29 Dec goals combo #2 (5 legs, odds 2.01; Al Wahda v Hatta listed Wed 30 Dec 12:55 UK on SofaScore) | 6b335a09875b0b23ac098095
