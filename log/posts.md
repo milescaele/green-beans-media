@@ -27,3 +27,4 @@
 2026-12-29 07:15 UK | X | meme | 4 legs tonight / 5th leg tomorrow at 12:55 / Me until then: #FootballTwitter #UAEProLeague | waiting skeleton GIF | confirmed, profile 35 posts
 2026-12-29 | NOTE | the 07:20 UK "sleep schedule" meme is NOT on the profile; it did not post
 2026-12-29 07:20 UK | X | image | 29 Dec gem slips (single 2.01, accas 2.07/2.69/2.10, model %) | 6b335ea38620d104d90e25b9
+2026-12-29 07:30 UK | X | image | Longest slip of the day: 10 goals legs, odds 2.22 (GemBet slip redrawn) | 6b33606ea3c954fcad00bc74
