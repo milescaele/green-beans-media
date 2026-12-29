@@ -28,3 +28,5 @@
 2026-12-29 | NOTE | the 07:20 UK "sleep schedule" meme is NOT on the profile; it did not post
 2026-12-29 07:20 UK | X | image | 29 Dec gem slips (single 2.01, accas 2.07/2.69/2.10, model %) | 6b335ea38620d104d90e25b9
 2026-12-29 07:30 UK | X | image | Longest slip of the day: 10 goals legs, odds 2.22 (GemBet slip redrawn) | 6b33606ea3c954fcad00bc74
+2026-12-29 07:35 UK | X | image | "Today's a big day" all 5 slips in one image (2.07, 2.01, 2.22, Mavs 1.95, 3-leg 2.17), no stakes | 6b336186933e27b6260d7827
+2026-12-29 | NOTE | open slips to settle: combo 2.07, combo#2 2.01 (Al Wahda Wed 12:55 UK), longest 10-leg 2.22, Mavs single 1.95 (Wed 01:00), 3-leg 2.17 (Al Jazira Wed 15:45 UK). Gem card said Al Jazira "15:45" without "Wed".
