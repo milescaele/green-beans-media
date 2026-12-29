@@ -22,3 +22,7 @@
 2026-12-29 07:20 UK | X | meme | Football on the 26th, 27th, 28th and again tonight. / My sleep schedule: #PremierLeague #FootballTwitter | EXPERIMENT: "My sleep schedule:" format, GIF search "exhausted" (0% battery) | UNCONFIRMED: Post clicked, then the browser went offline before the profile could be checked (count was 30 before)
 2026-12-29 07:00 UK | X | image | 29 Dec goals combo the user is on (5 legs O1.5, odds 2.07; GemBet slip redrawn, no bookmaker/QR/code) | 6b3359571bac82a1cf068684
 2026-12-29 07:03 UK | X | image | 29 Dec goals combo #2 (5 legs, odds 2.01; Al Wahda v Hatta listed Wed 30 Dec 12:55 UK on SofaScore) | 6b335a09875b0b23ac098095
+2026-12-29 07:10 UK | X | image | Stat of the day: Spurs v Brighton 27 goals in last 6 PL meetings | 6b335bd1530c50c66a0a4972
+2026-12-29 07:11 UK | X | image | NBA 2-fold cashed 2/2 (Warriors +10, Celtics ML, odds 2.33, no stake) "we do NBA too" | 6b335bf8ea6c8440ee084c09
+2026-12-29 07:15 UK | X | meme | 4 legs tonight / 5th leg tomorrow at 12:55 / Me until then: #FootballTwitter #UAEProLeague | waiting skeleton GIF | confirmed, profile 35 posts
+2026-12-29 | NOTE | the 07:20 UK "sleep schedule" meme is NOT on the profile; it did not post
