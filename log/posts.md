@@ -26,3 +26,4 @@
 2026-12-29 07:11 UK | X | image | NBA 2-fold cashed 2/2 (Warriors +10, Celtics ML, odds 2.33, no stake) "we do NBA too" | 6b335bf8ea6c8440ee084c09
 2026-12-29 07:15 UK | X | meme | 4 legs tonight / 5th leg tomorrow at 12:55 / Me until then: #FootballTwitter #UAEProLeague | waiting skeleton GIF | confirmed, profile 35 posts
 2026-12-29 | NOTE | the 07:20 UK "sleep schedule" meme is NOT on the profile; it did not post
+2026-12-29 07:20 UK | X | image | 29 Dec gem slips (single 2.01, accas 2.07/2.69/2.10, model %) | 6b335ea38620d104d90e25b9
