@@ -20,3 +20,4 @@
 2026-12-28 21:15 UK | X | image | 28 Dec goals combo CASHED 5/5 (odds 2.07, no stake) | 6b32d1408f9d3bf31b0718d6
 2026-12-29 15:00 UK | X | video | Port Vale v Rovers pre-match analysis (3D, unbranded, scheduled) | 6b32d70ac2e327497b0ab244
 2026-12-29 07:20 UK | X | meme | Football on the 26th, 27th, 28th and again tonight. / My sleep schedule: #PremierLeague #FootballTwitter | EXPERIMENT: "My sleep schedule:" format, GIF search "exhausted" (0% battery) | UNCONFIRMED: Post clicked, then the browser went offline before the profile could be checked (count was 30 before)
+2026-12-29 07:00 UK | X | image | 29 Dec goals combo the user is on (5 legs O1.5, odds 2.07; GemBet slip redrawn, no bookmaker/QR/code) | 6b3359571bac82a1cf068684
