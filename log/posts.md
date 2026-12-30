@@ -38,3 +38,4 @@
 2026-12-30 08:30 UK | TikTok | video | Aston Villa v Liverpool stats (PL, 20:15 UK; goals, xG, conceded, possession, shots per game, SofaScore) | 6b34bc55a8241efcc709f308
 2026-12-30 08:15 UK | NOTE | meme run skipped: built-in browser offline (laptop not connected). Unused idea: "Me at 7:29pm tonight with five Premier League games kicking off at once" (GIF "overwhelmed"), 30 Dec 7:30pm PL slate
 2026-12-30 08:45 UK | X | video | Port Vale 1-0 Rovers post-match analysis (3D + 2 snapshots, unbranded) | 6b34c1dbc7461127a70fb723
+2026-12-30 18:22 UK | NOTE | late duplicate run (scheduled 11:43 UTC): X results still skipped (no 2026-12-29.json), TikTok already posted today (Villa v Liverpool), nothing new posted | -
