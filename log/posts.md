@@ -40,3 +40,8 @@
 2026-12-30 08:45 UK | X | video | Port Vale 1-0 Rovers post-match analysis (3D + 2 snapshots, unbranded) | 6b34c1dbc7461127a70fb723
 2026-12-30 18:22 UK | NOTE | late duplicate run (scheduled 11:43 UTC): X results still skipped (no 2026-12-29.json), TikTok already posted today (Villa v Liverpool), nothing new posted | -
 2026-12-30 18:30 UK | X | meme | Me at 7:29pm trying to watch five Premier League games kicking off at once #PremierLeague #FootballTwitter | EXPERIMENT: posted ~1h before a 5-game 19:30 PL slate (timing test), GIF search "overwhelmed" ("It's too much!") | confirmed, profile 42 posts. Prior memes all 0 likes at check
+2026-12-30 19:41 UK | X | reply | @LFC: Liverpool have lost just 1 of their 8 away league games t
+2026-12-30 19:41 UK | X | reply | @ChelseaFC: Chelsea have scored in 6 of their 8 away league games t
+2026-12-30 19:41 UK | X | reply | @Arsenal: Arsenal have conceded just 8 goals in 9 away league games
+2026-12-30 19:41 UK | X | reply | @IpswichTown: Ipswich have held Forest, Villa and Brentford at Portman Ro
+2026-12-30 19:41 UK | X | reply | @TouchlineX: Liverpool have scored in 7 of their 8 away league games t
