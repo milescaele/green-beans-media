@@ -45,3 +45,4 @@
 2026-12-30 19:41 UK | X | reply | @Arsenal: Arsenal have conceded just 8 goals in 9 away league games
 2026-12-30 19:41 UK | X | reply | @IpswichTown: Ipswich have held Forest, Villa and Brentford at Portman Ro
 2026-12-30 19:41 UK | X | reply | @TouchlineX: Liverpool have scored in 7 of their 8 away league games t
+2026-12-30 22:15 UK | X | meme | POV: you switched off Villa v Liverpool at 2-0 and missed Liverpool scoring five unanswered #AVLLIV #PremierLeague #FootballTwitter | EXPERIMENT: "POV:" format, posted live near full time of a big comeback (Villa 2-0 up, Liverpool 5-2 at 89', SofaScore), GIF search "what did i miss" ("WHAT'D I MISS?") | confirmed, profile 48 posts. Earlier memes all 0 likes at check
