@@ -34,3 +34,5 @@
 2026-12-29 07:41 UK | X | image | 29 Dec gem slips v2, odds only, no % (Al Jazira Wed 15:45) | 6b33625b9bb3d6007d057c62
 2026-12-30 08:00 UK | X | meme | Near-miss: longest slip 9/10 (Watford 0-0 Wolves needed one goal), Everton 0-0 City + Linfield 0-0 Coleraine sank both combos, Mavs single landed | dog-reaching-for-ball "so close" GIF | #WatfordFC #EFL #FootballTwitter | confirmed, profile 40 posts
 2026-12-30 | RESULTS 29 Dec slips | longest 10-leg LOST 9/10 (Watford 0-0) | combo 2.07 LOST 4/5 (Everton 0-0) | combo#2 2.01 LOST (Linfield 0-0; Al Wahda pending) | Mavs single 1.95 WON 115-99 | 3-leg 2.17 cashed out (Thunder 116-104, Pacers 120-118 won; Al Jazira pending)
+2026-12-30 | X | video | results video skipped: no data/results/2026-12-29.json in the kit | -
+2026-12-30 08:30 UK | TikTok | video | Aston Villa v Liverpool stats (PL, 20:15 UK; goals, xG, conceded, possession, shots per game, SofaScore) | 6b34bc55a8241efcc709f308
