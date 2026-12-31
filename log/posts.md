@@ -51,3 +51,5 @@
 2026-12-30 23:15 UK | X | image | 30 Dec goals combo cashed 4/4 (odds 1.93, no stake) | 6b358f65d19c9777670d56c2 | profit meme declined (no profit claims rule)
 2026-12-30 23:20 UK | X | meme | Units meme at the user's explicit request: 10 slips 1u each at posted odds, 6W 4L, +3.04u (wins 2.07+2.33+1.95+2.07+2.69+1.93=13.04 back from 10 staked; the cashed-out slip counted at its posted 2.07) + 'phew close one' GIF, 'past results are no guarantee. 18+' | confirmed, profile 51 posts
 2026-12-30 23:25 UK | X | meme | Heaven meme: life before/after the free Telegram, heaven gates GIF, link in bio, 18+ | #FootballTwitter #FootballTips | confirmed, profile 52 posts | rich/money GIF skipped (no lifestyle flexing rule)
+2026-12-31 10:20 UK | X | pin | Pinned the Rovers 1-2 Walsall analysis (replaces the out-of-date 32-0 post) | 2137090519222091861
+2027-01-01 18:00 UK | X | video | EXPERIMENT: Northampton v Rovers preview in the new analyst style (verdict hook "STOP DALE.", burnt-in captions, 3 annotated stills, requests CTA, tags 3 Rovers accounts) — scheduled | 6b362fcf9f61134d7f09ff44
