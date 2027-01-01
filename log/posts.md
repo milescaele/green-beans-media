@@ -53,3 +53,4 @@
 2026-12-30 23:25 UK | X | meme | Heaven meme: life before/after the free Telegram, heaven gates GIF, link in bio, 18+ | #FootballTwitter #FootballTips | confirmed, profile 52 posts | rich/money GIF skipped (no lifestyle flexing rule)
 2026-12-31 10:20 UK | X | pin | Pinned the Rovers 1-2 Walsall analysis (replaces the out-of-date 32-0 post) | 2137090519222091861
 2027-01-01 18:00 UK | X | video | EXPERIMENT: Northampton v Rovers preview in the new analyst style (verdict hook "STOP DALE.", burnt-in captions, 3 annotated stills, requests CTA, tags 3 Rovers accounts) — scheduled | 6b362fcf9f61134d7f09ff44
+2027-01-01 06:40 UK | X | image | NBA 4-fold cashed 4/4 on New Year's Eve (Spurs, Cavs, Hawks, Lakers; odds 2.17, no stake) | 6b3749d6791cf7a5070066d5
