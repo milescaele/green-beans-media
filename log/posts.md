@@ -57,3 +57,4 @@
 2027-01-01 06:55 UK | X | meme reply (@EFL) | me sprinting past every new year's resolution straight to the 12:30 kick-off | EXPERIMENT: meme as reply under @EFL "Happy New Year (matchday)" (320 likes, 6h old), GIF search "cartoon running fast" (running pink blob) | confirmed on Replies tab
 2027-01-01 06:44 UK | TikTok | video | Leeds v Everton stats (PL, 20:00 UK; goals, xG, conceded, shots, possession per game, SofaScore) | 6b374b155b3ca790170e0993
 2027-01-01 06:44 UK | X | video | results video skipped: no data/results/2026-12-31.json in the kit | -
+2027-01-01 16:57 UK | NOTE | late duplicate run (scheduled 11:43 UTC): X results still skipped (no 2026-12-31.json), TikTok already posted today (Leeds v Everton), nothing new posted | -
