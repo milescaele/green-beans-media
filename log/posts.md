@@ -55,3 +55,5 @@
 2027-01-01 18:00 UK | X | video | EXPERIMENT: Northampton v Rovers preview in the new analyst style (verdict hook "STOP DALE.", burnt-in captions, 3 annotated stills, requests CTA, tags 3 Rovers accounts) — scheduled | 6b362fcf9f61134d7f09ff44
 2027-01-01 06:40 UK | X | image | NBA 4-fold cashed 4/4 on New Year's Eve (Spurs, Cavs, Hawks, Lakers; odds 2.17, no stake) | 6b3749d6791cf7a5070066d5
 2027-01-01 06:55 UK | X | meme reply (@EFL) | me sprinting past every new year's resolution straight to the 12:30 kick-off | EXPERIMENT: meme as reply under @EFL "Happy New Year (matchday)" (320 likes, 6h old), GIF search "cartoon running fast" (running pink blob) | confirmed on Replies tab
+2027-01-01 06:44 UK | TikTok | video | Leeds v Everton stats (PL, 20:00 UK; goals, xG, conceded, shots, possession per game, SofaScore) | 6b374b155b3ca790170e0993
+2027-01-01 06:44 UK | X | video | results video skipped: no data/results/2026-12-31.json in the kit | -
