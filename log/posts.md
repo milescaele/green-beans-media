@@ -58,3 +58,4 @@
 2027-01-01 06:44 UK | TikTok | video | Leeds v Everton stats (PL, 20:00 UK; goals, xG, conceded, shots, possession per game, SofaScore) | 6b374b155b3ca790170e0993
 2027-01-01 06:44 UK | X | video | results video skipped: no data/results/2026-12-31.json in the kit | -
 2027-01-01 16:57 UK | NOTE | late duplicate run (scheduled 11:43 UTC): X results still skipped (no 2026-12-31.json), TikTok already posted today (Leeds v Everton), nothing new posted | -
+2027-01-01 17:00 UK | X | meme reply (@BCFC) | the centre-back wandering up front in the 80th minute and finishing the comeback like it's nothing (Birmingham 2-1 Portsmouth, Klarer 80', SofaScore) | dog sunglasses (golden retriever) | confirmed on Replies tab; under BCFC goal post (209 likes, 17 min old)
