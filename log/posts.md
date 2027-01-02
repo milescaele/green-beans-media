@@ -67,3 +67,4 @@
 2027-01-01 17:48 UK | X | reply | @weare72cast (12.3K, Boro 7-1 Preston): preston managed 0.22 xg all afternoon and their only goal was an own goal, boro could have had double figures 😳 | liked, confirmed sent
 2027-01-01 17:52 UK | X | reply | @TheEFCForum (20.5K, "your score" for Leeds v Everton 20:00): PRED: hate to say it but leeds are unbeaten in 10 at elland road and you've won 1 of your last 10 away. 2-1 leeds, mark my words | liked, confirmed sent | no calls file for today, own read (SofaScore: Leeds last 10 PL home 7W 3D, Everton last 10 PL away 1W)
 2027-01-01 17:52 UK | NOTE | own posts: no comments to answer; no new Rovers posts from @BristolRoversSC / @0contextrovers in the last 12h; Burnley v Sheff Utd already kicked off 17:30 so that preview draft was dropped
+2027-01-02 07:15 UK | X | image | New Year's Day goals combo cashed 4/4 (Championship; odds 2.17, no stake) | 6b38a391d0bfe581130fb5d5
